@@ -1,0 +1,208 @@
+{
+  "version": "1.0.0",
+  "updated_at": "2026-12-25T02:00:56Z",
+  "items": [
+    {
+      "id": "google-ai-studio",
+      "provider": "Google AI Studio",
+      "name": "Gemini API 免费层",
+      "models": [
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-lite",
+        "gemini-2.5-pro"
+      ],
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "signup_url": "https://aistudio.google.com/apikey",
+      "quota_note": "提供免费 RPM/RPD 额度（部分区域/模型数据可能用于产品改进），支持 OpenAI 兼容端点",
+      "tags": [
+        "OpenAI兼容",
+        "无需绑卡",
+        "长上下文",
+        "多模态"
+      ],
+      "status": "preferred",
+      "reason": "",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "id": "groq-free",
+      "provider": "Groq",
+      "name": "Groq LPU 极速推理免费层",
+      "models": [
+        "llama-3.1-8b-instant",
+        "llama-3.3-70b-versatile",
+        "meta-llama/llama-4-scout-17b-16e-instruct",
+        "qwen/qwen3-32b"
+      ],
+      "base_url": "https://api.groq.com/openai/v1",
+      "signup_url": "https://console.groq.com/keys",
+      "quota_note": "免费层无需绑卡，按模型限制 RPM/RPD/TPM（如 30 RPM，每日数千次调用，具体以控制台为准）",
+      "tags": [
+        "OpenAI兼容",
+        "无需绑卡",
+        "极速推理",
+        "海外"
+      ],
+      "status": "preferred",
+      "reason": "",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "id": "openrouter-free",
+      "provider": "OpenRouter",
+      "name": "OpenRouter 免费模型聚合（实时 18 个）",
+      "models": [
+        "google/gemma-4-26b-a4b-it:free",
+        "google/gemma-4-31b-it:free",
+        "google/lyria-3-clip-preview",
+        "google/lyria-3-pro-preview",
+        "google/lyria-4",
+        "liquid/lfm-3-1.7b:free",
+        "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+        "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "nvidia/nemotron-3.5-lightning:free",
+        "nvidia/nemotron-3.5-super-vl:free",
+        "openrouter/free",
+        "particle-ai/particle-1:free",
+        "prime-intellect/intellect-4:free",
+        "recursive/flint-v1.1:free",
+        "scaledown/toolcall:free",
+        "z-ai/glm-5.3:free",
+        "~recursive/flint-latest:free",
+        "~z-ai/glm-latest:free"
+      ],
+      "base_url": "https://openrouter.ai/api/v1",
+      "signup_url": "https://openrouter.ai/settings/keys",
+      "quota_note": "每日免费额度约 50 次请求（历史累计充值 ≥$10 后提升至约 1000 次/日），20 RPM",
+      "tags": [
+        "OpenAI兼容",
+        "无需绑卡",
+        "聚合平台",
+        "自动抓取",
+        "多模态",
+        "推理"
+      ],
+      "status": "preferred",
+      "reason": "",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "id": "github-models",
+      "provider": "GitHub Models",
+      "name": "GitHub Models Prototyping 免费层",
+      "models": [
+        "deepseek/deepseek-r1",
+        "meta/llama-3.3-70b-instruct",
+        "openai/gpt-4.1-mini"
+      ],
+      "base_url": "https://models.github.ai/inference",
+      "signup_url": "https://github.com/marketplace/models",
+      "quota_note": "使用 GitHub Token 调用，受较严格的 RPM 与 RPD 限制（适合原型测试，不适合生产高并发）",
+      "tags": [
+        "OpenAI兼容",
+        "需GitHub账号",
+        "原型测试"
+      ],
+      "status": "tight_quota",
+      "reason": "",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "id": "siliconflow-free",
+      "provider": "SiliconFlow (硅基流动)",
+      "name": "硅基流动永久免费小模型",
+      "models": [
+        "Qwen/Qwen2.5-7B-Instruct",
+        "Qwen/Qwen2.5-Coder-7B-Instruct",
+        "THUDM/glm-4-9b-chat"
+      ],
+      "base_url": "https://api.siliconflow.cn/v1",
+      "signup_url": "https://cloud.siliconflow.cn/",
+      "quota_note": "部分 7B–9B 开源模型提供免费额度，国内直连延迟低；高阶模型需按量计费",
+      "tags": [
+        "OpenAI兼容",
+        "国内直连",
+        "开源模型",
+        "中文友好"
+      ],
+      "status": "tight_quota",
+      "reason": "",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "id": "together-trial",
+      "provider": "Together AI",
+      "name": "Together AI 新用户试用额度",
+      "models": [
+        "meta-llama/Llama-3.3-70B-Instruct-Turbo"
+      ],
+      "base_url": "https://api.together.xyz/v1",
+      "signup_url": "https://api.together.ai/",
+      "quota_note": "新注册一次性赠送体验金（额度及到期规则以官网实时说明为准），用完即止",
+      "tags": [
+        "OpenAI兼容",
+        "一次性额度",
+        "海外"
+      ],
+      "status": "one_time",
+      "reason": "",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "id": "cloudflare-workers-ai",
+      "provider": "Cloudflare Workers AI",
+      "name": "Cloudflare 每日免费 Neurons",
+      "models": [
+        "@cf/meta/llama-3.1-8b-instruct",
+        "@cf/qwen/qwen1.5-14b-chat-awq"
+      ],
+      "base_url": "https://api.cloudflare.com/client/v4/accounts/{ACCOUNT_ID}/ai/v1",
+      "signup_url": "https://dash.cloudflare.com/",
+      "quota_note": "每日免费 10,000 Neurons，需配置 Account ID 与 API Token",
+      "tags": [
+        "OpenAI兼容",
+        "边缘推理",
+        "需AccountID"
+      ],
+      "status": "conditional",
+      "reason": "需要自行替换 Base URL 中的 Account ID 并创建 Workers AI 权限 Token",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "id": "example-expired-promo",
+      "provider": "Example Legacy Provider",
+      "name": "已结束的限时免费活动（示例条目）",
+      "models": [
+        "legacy-model-7b-free"
+      ],
+      "base_url": "https://example.com/v1",
+      "signup_url": "https://example.com",
+      "quota_note": "活动已终止，仅作历史记录保留",
+      "tags": [
+        "示例",
+        "历史记录"
+      ],
+      "status": "expired",
+      "reason": "官方已停止免费接口，可在 manual_overrides.json 中替换或移除",
+      "last_checked": "2026-12-25"
+    },
+    {
+      "id": "example-excluded-card",
+      "provider": "Example Card-Required",
+      "name": "强制绑卡/实名限制渠道（示例条目）",
+      "models": [
+        "sample-gated-model"
+      ],
+      "base_url": "https://example.org/v1",
+      "signup_url": "https://example.org",
+      "quota_note": "需绑定信用卡并预授权扣款",
+      "tags": [
+        "示例",
+        "需绑卡"
+      ],
+      "status": "excluded",
+      "reason": "存在强制绑卡或高门槛限制，不满足低门槛免费跟踪标准",
+      "last_checked": "2026-12-25"
+    }
+  ]
+}
